@@ -1,4 +1,4 @@
-# Genetic Algorithm: Object-Oriented vs. Functional Programming
+# Genetic Algorithm: Object-Oriented vs Functional Programming
 
 **Name**: Huynh Tan Tien
 
